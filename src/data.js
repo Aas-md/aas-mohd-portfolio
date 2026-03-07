@@ -140,9 +140,9 @@ const portfolioData = {
     ],
 
     contact: {
-        email: "yourmail@gmail.com",
-        github: "github.com/yourgithub",
-        linkedin: "linkedin.com/in/yourlinkedin",
+        email: "aasmohd98972@gmail.com",
+        github: "https://github.com/Aas-md",
+        linkedin: "https://www.linkedin.com/in/aas-mohammad-a28a9a202/",
     },
 };
 

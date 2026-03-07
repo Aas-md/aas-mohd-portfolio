@@ -189,7 +189,7 @@ function App() {
               <span className="icon">📧</span>
               <div>
                 <h4>Email</h4>
-                <p>prashantmish932@gmail.com</p>
+                <p>{p.contact.email}</p>
               </div>
             </div>
 
@@ -197,7 +197,7 @@ function App() {
               <span className="icon">📞</span>
               <div>
                 <h4>Phone</h4>
-                <p>+91 9540396441</p>
+                <p>+91 9897254946</p>
               </div>
             </div>
 

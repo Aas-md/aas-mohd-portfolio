@@ -3,10 +3,10 @@ import Navbar from "./Navbar";
 import data from "./data";
 import "./portfolio.css";
 import myimg from "./assets/pass_photo.jpg";
+import Links from "./Links";
 // import './App.css'
 
 function App() {
-
   const p = data;
 
   return (
@@ -14,12 +14,7 @@ function App() {
       <Navbar name={p.name} />
 
       <section id="home" className="hero">
-
-        <img
-          src={myimg}
-          alt="profile"
-          className="profile"
-        />
+        <img src={myimg} alt="profile" className="profile" />
 
         <h1>
           Hi, I'm <span>{p.name}</span>
@@ -27,15 +22,18 @@ function App() {
 
         <h2>{p.title}</h2>
 
-        <p className="hero-text">
-          {p.desc}
-        </p>
-
+        <p className="hero-text" >{p.desc}</p>
+         <Links />
       </section>
 
-      <section id="about" className="section">
+     
+       
+     
+
+      <section id="about" className="hero">
         <h2>About Me</h2>
-        <p className="hero-text">{p.about}</p>
+        <p className="hero-text" >{p.about}</p>
+      
       </section>
 
       <section id="education" className="section">
@@ -48,7 +46,6 @@ function App() {
             <span>{edu.year}</span>
           </div>
         ))}
-
       </section>
 
       {/* <section id="skills" className="section">
@@ -62,47 +59,30 @@ function App() {
 
         </section> */}
 
-
       <section id="skills" className="skills-section">
-
         <h2>Technical Skills</h2>
 
-        <p className="skills-sub">
-          A comprehensive overview of my technical skills and development expertise
-        </p>
+        <p className="skills-sub">A comprehensive overview of my technical skills and development expertise</p>
 
         <div className="skills-grid">
-
           {p.skills.map((skill, i) => (
             <div className="skill-card" key={i}>
-
-              <img
-                src={skill.icon}
-                alt={skill.name}
-                className="skill-icon"
-              />
+              <img src={skill.icon} alt={skill.name} className="skill-icon" />
 
               <h3 className="skill-name">{skill.name}</h3>
 
               <p className="skill-type">{skill.type}</p>
-
             </div>
           ))}
-
         </div>
-
       </section>
 
       <section id="projects" className="projects-section">
-
         <h2 className="section-title">Projects</h2>
 
         <div className="projects-grid">
-
           {p.projects.map((pro, i) => (
-
             <div key={i} className="project-card">
-
               <h3>{pro.title}</h3>
 
               <p className="project-desc">{pro.description}</p>
@@ -112,7 +92,9 @@ function App() {
 
                 <div className="tech-tags">
                   {pro.tech.map((t, index) => (
-                    <span key={index} className="tech-tag">{t}</span>
+                    <span key={index} className="tech-tag">
+                      {t}
+                    </span>
                   ))}
                 </div>
               </div>
@@ -128,7 +110,6 @@ function App() {
               </div>
 
               <div className="project-buttons">
-
                 <a href={pro.github} target="_blank" rel="noreferrer" className="btn-outline">
                   View Code
                 </a>
@@ -136,15 +117,10 @@ function App() {
                 <a href={pro.live} target="_blank" rel="noreferrer" className="btn-primary">
                   Live Demo
                 </a>
-
               </div>
-
             </div>
-
           ))}
-
         </div>
-
       </section>
 
       <section id="experience" className="section">
@@ -159,30 +135,25 @@ function App() {
             <p>{exp.desc}</p>
           </div>
         ))}
-
       </section>
 
       <section id="contact" className="contact-section">
-
         <div className="contact-header">
           <h2>Get In Touch</h2>
           <p>
-            I'm always open to discussing new opportunities, interesting projects,
-            or just having a chat about technology
+            I'm always open to discussing new opportunities, interesting projects, or just having a chat about
+            technology
           </p>
         </div>
 
         <div className="contact-container">
-
           {/* LEFT SIDE */}
           <div className="contact-info">
-
             <h3>Let's Connect</h3>
 
             <p>
-              Whether you have a project in mind, want to collaborate, or just want
-              to say hello, I'd love to hear from you. Feel free to reach out
-              through any of the channels below.
+              Whether you have a project in mind, want to collaborate, or just want to say hello, I'd love to hear from
+              you. Feel free to reach out through any of the channels below.
             </p>
 
             <div className="info-item">
@@ -208,20 +179,15 @@ function App() {
                 <p>Delhi, India</p>
               </div>
             </div>
-
           </div>
-
 
           {/* RIGHT SIDE FORM */}
 
           <div className="contact-form">
-
             <h3>Send a Message</h3>
 
             <form>
-
               <div className="form-row">
-
                 <div className="form-group">
                   <label>Name *</label>
                   <input type="text" placeholder="Your full name" />
@@ -231,7 +197,6 @@ function App() {
                   <label>Email *</label>
                   <input type="email" placeholder="your.email@example.com" />
                 </div>
-
               </div>
 
               <div className="form-group">
@@ -245,21 +210,15 @@ function App() {
               </div>
 
               <button className="send-btn">Send Message</button>
-
             </form>
-
           </div>
-
         </div>
-
       </section>
 
       <footer className="footer">
         <p>© 2024 Aas Mohammad. Built with React & modern web technologies.</p>
 
-        <p className="footer-love">
-          Designed and developed with ❤️
-        </p>
+        <p className="footer-love">Designed and developed with ❤️</p>
       </footer>
     </>
   );
